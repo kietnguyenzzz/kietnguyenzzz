@@ -72,7 +72,7 @@
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kietnguyenzzz&theme=github-dark-simple&area=true&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=58a6ff" width="100%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/58a6ff/kietnguyenzzz" width="100%" alt="Contribution Chart" />
 </p>
 
 ---
