@@ -60,10 +60,10 @@
   <table>
     <tr>
       <td align="center" width="54%">
-        <img src="https://github-readme-stats.vercel.app/api?username=KayTiee-68z&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" width="100%" />
+        <img src="https://github-readme-stats.vercel.app/api?username=kietnguyenzzz&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" width="100%" />
       </td>
       <td align="center" width="46%">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KayTiee-68z&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="100%" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kietnguyenzzz&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="100%" />
       </td>
     </tr>
   </table>
@@ -72,7 +72,7 @@
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KayTiee-68z&theme=github-dark-simple&area=true&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=58a6ff" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kietnguyenzzz&theme=github-dark-simple&area=true&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=58a6ff" width="100%" alt="Contribution Graph" />
 </p>
 
 ---
