@@ -6,7 +6,7 @@
 <br/>
 
 [![Website](https://img.shields.io/badge/Website-kaytiee.id.vn-0969DA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kaytiee.id.vn)
-[![GitHub](https://img.shields.io/badge/GitHub-KayTiee--68z-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KayTiee-68z)
+[![GitHub](https://img.shields.io/badge/GitHub-kietnguyenzzz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KayTiee-68z)
 [![Profile Views](https://komarev.com/ghpvc/?username=KayTiee-68z&style=for-the-badge&color=0969DA&label=Views)](https://github.com/KayTiee-68z)
 
 <br/>
