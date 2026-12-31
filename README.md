@@ -60,10 +60,10 @@
   <table>
     <tr>
       <td align="center" width="54%">
-        <img src="https://github.com/anuraghazra/github-readme-stats/api?username=kietnguyenzzz&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" width="100%" />
+        <img src="https://github-readme-stats.vercel.app/api?username=kietnguyenzzz&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" alt="GitHub Stats" width="100%" />
       </td>
       <td align="center" width="46%">
-        <img src="https://github.com/anuraghazra/github-readme-stats/api/top-langs/?username=kietnguyenzzz&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="100%" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kietnguyenzzz&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="100%" />
       </td>
     </tr>
   </table>
